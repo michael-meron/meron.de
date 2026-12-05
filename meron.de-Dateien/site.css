@@ -1,0 +1,112 @@
+/* Schriften */
+@font-face {
+    font-family: 'PT Serif';
+    font-weight: 400;
+    font-style: normal;
+    src: local('PT Serif'), url('fonts/PT_Serif-Web-Regular.woff') format('woff');
+}
+@font-face {
+    font-family: 'PT Serif';
+    font-weight: 400;
+    font-style: italic;
+    src: local('PT Serif Italic'), url('fonts/PT_Serif-Web-Italic.woff') format('woff');
+}
+
+/* Reset */
+html, body { height: 100%; margin: 0; background-color: #ffffff; }
+h1, h2, h3, h4, h5, h6, p { margin: 0; padding: 0; }
+img, a img { border: 0; }
+img { display: block; }
+
+/* Grundgerüst */
+.site .inner     { position: relative; margin: 0 auto; padding: 20px; width: 960px; }
+.site .inner::before { content: " "; display: table; }
+.site .inner::after  { content: " "; display: table; clear: both; }
+
+@media only screen and (max-width: 1023px) { .site .inner { width: 720px; } }
+@media only screen and (max-width:  767px) { .site .inner { width: 530px; } }
+@media only screen and (max-width:  568px) { .site .inner { width: 420px; padding: 10px; } }
+@media only screen and (max-width:  480px) { .site .inner { width: auto; } }
+
+/* Hero-Header */
+.site .hero { overflow: hidden; padding: 0; }
+.site .hero .inner,
+.site .content .inner { padding: 0; }
+.site #emotion-header,
+.site .content .inner { border-radius: 2px; }
+
+div#emotion-header          { position: relative; line-height: 0; overflow: hidden; }
+img#emotion-header-logo     { position: absolute; z-index: 4; }
+#emotion-header-title-svg   { display: block; position: absolute; z-index: 5; overflow: visible; }
+
+/* Inhaltslayout */
+.site .gutter           { padding: 10px 20px; }
+.site .main .gutter     { padding: 20px 40px; }
+.site .main             { float: left; width: 52%; }
+.site .footer           { min-height: 20px; }
+.site .footer .inner    { padding-top: 5px; }
+.site .footer .gutter   { padding-top: 0; }
+
+@media only screen and (min-width: 768px) {
+    body.no-sidebar .site .main { width: 76% !important; float: right !important; }
+}
+@media only screen and (min-width: 767px) and (max-width: 1023px) {
+    .site .main { float: left; width: 70%; }
+}
+@media only screen and (max-width: 767px) {
+    .site .main { width: auto; float: none; }
+}
+@media only screen and (max-width: 568px) {
+    .site .main .gutter { padding: 20px 10px; }
+}
+
+/* Seiteninhalt — Modulcontainer */
+.site div.n { padding: 5px; margin: 1em 0; }
+
+/* Footer-Layout */
+div#contentfooter { width: 100%; padding: 0; margin: 0; font-size: 14px; line-height: 140%; }
+
+
+/* Typografie — Basisbereich (weiß) */
+.site .layout {
+    background-color: #ffffff;
+    color: #474747;
+    font-family: 'PT Serif', serif;
+    font-size: 18.2px;
+    line-height: 1.4;
+    -webkit-text-size-adjust: none;
+    min-height: 100%;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    word-wrap: break-word;
+    white-space: normal;
+}
+.site .layout h1 {
+    color: #474747;
+    font-family: Helvetica, 'Helvetica Neue', 'Trebuchet MS', sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0.67em 0;
+}
+.site .layout p       { color: #474747; margin: 0; }
+.site .layout a       { color: #474747; text-decoration: underline; }
+.site .layout a:hover { text-decoration: none; }
+
+/* Typografie — Farbzone 1 (Inhaltsbereich, hellblau) */
+.site .zone-1 {
+    background-color: #aacce2;
+    color: #264153;
+    font-family: 'PT Serif', serif;
+    font-size: 19.5px;
+}
+.site .zone-1 h1 { color: #717d97; font-family: Helvetica, 'Helvetica Neue', 'Trebuchet MS', sans-serif; font-size: 28px; font-weight: bold; }
+.site .zone-1 p  { color: #264153; font-family: 'PT Serif', serif; font-size: 19.5px; }
+.site .zone-1 a  { color: #717d97; font-style: italic; }
+
+/* Typografie — Farbzone 2 (Hero-Header, dunkelblau) */
+.site .zone-2 {
+    background-color: #4d71b3;
+    color: #edf1f7;
+    font-family: Helvetica, 'Helvetica Neue', 'Trebuchet MS', sans-serif;
+    font-size: 14px;
+}
